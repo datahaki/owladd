@@ -9,8 +9,8 @@ import ch.alpine.ascony.win.AbstractDemo;
 import ch.alpine.bridge.gfx.GeometricLayer;
 import ch.alpine.bridge.gfx.PvmBuilder;
 import ch.alpine.bridge.gfx.RenderInterface;
-import ch.alpine.bridge.ref.Fuse;
 import ch.alpine.bridge.ref.ann.ReflectionMarker;
+import ch.alpine.bridge.util.Fuse;
 import ch.alpine.tensor.Tensor;
 
 class EspDemo extends AbstractDemo implements RenderInterface, Runnable {
