@@ -7,8 +7,8 @@ import java.util.List;
 
 import org.junit.jupiter.api.Test;
 
+import ch.alpine.extern.Serialization;
 import ch.alpine.owlets.math.state.StateTime;
-import ch.alpine.tensor.ext.Serialization;
 
 class KlotskiDemoTest {
   @Test

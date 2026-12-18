@@ -15,12 +15,12 @@ import javax.imageio.ImageIO;
 
 import ch.alpine.bridge.gfx.GeometricLayer;
 import ch.alpine.bridge.gfx.RenderInterface;
+import ch.alpine.extern.HomeDirectory;
 import ch.alpine.owlets.math.state.StateTime;
 import ch.alpine.sophus.lie.se2.Se2Matrix;
 import ch.alpine.tensor.Scalars;
 import ch.alpine.tensor.Tensor;
 import ch.alpine.tensor.Tensors;
-import ch.alpine.tensor.ext.HomeDirectory;
 import ch.alpine.tensor.red.Times;
 
 class KlotskiPlot {

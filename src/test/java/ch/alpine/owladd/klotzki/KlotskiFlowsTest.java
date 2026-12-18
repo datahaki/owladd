@@ -3,7 +3,7 @@ package ch.alpine.owladd.klotzki;
 
 import org.junit.jupiter.api.Test;
 
-import ch.alpine.tensor.ext.Serialization;
+import ch.alpine.extern.Serialization;
 
 class KlotskiFlowsTest {
   @Test
