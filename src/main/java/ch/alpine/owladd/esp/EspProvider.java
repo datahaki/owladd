@@ -55,7 +55,7 @@ class EspProvider implements VoidProvider {
         Optional<GlcNode> optional = trajectoryPlanner.getBest();
         if (optional.isPresent()) {
           GlcNode glcNode = optional.orElseThrow();
-          System.out.println("$=" + glcNode.costFromRoot());
+          IO.println("$=" + glcNode.costFromRoot());
           List<StateTime> list = GlcNodes.getPathFromRootTo(glcNode);
           try {
             Export.object(EspExport.SOLUTION_PATH, list);
@@ -71,9 +71,9 @@ class EspProvider implements VoidProvider {
         GlcNode nextNode = optional.orElseThrow();
         _board = nextNode.state();
         trajectoryPlanner.expand(nextNode);
-        // System.out.println(String.format("#=%3d q=%3d $=%3s", domainMap.size(), queue.size(), nextNode.costFromRoot()));
+        // IO.println(String.format("#=%3d q=%3d $=%3s", domainMap.size(), queue.size(), nextNode.costFromRoot()));
       } else { // queue is empty
-        System.out.println("*** Queue is empty -- No Goal was found ***");
+        IO.println("*** Queue is empty -- No Goal was found ***");
         break;
       }
     }

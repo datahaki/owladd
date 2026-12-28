@@ -148,7 +148,7 @@ class KlotskiPlot {
   public static void export(KlotskiSolution klotskiSolution) throws IOException {
     KlotskiProblem klotskiProblem = klotskiSolution.klotskiProblem();
     List<StateTime> list = klotskiSolution.list();
-    System.out.println(list.size());
+    IO.println(list.size());
     int index = 0;
     Path folder = HomeDirectory.Pictures.resolve(klotskiProblem.name());
     Files.createDirectories(folder);

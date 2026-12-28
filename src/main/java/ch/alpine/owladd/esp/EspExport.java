@@ -25,7 +25,7 @@ enum EspExport {
 
   static void main() throws ClassNotFoundException, IOException, DataFormatException {
     List<StateTime> list = Import.object(SOLUTION_PATH);
-    System.out.println(list.size());
+    IO.println(list.size());
     int index = 0;
     Path folder = HomeDirectory.Pictures.resolve("ESP");
     Files.createDirectories(folder);

@@ -63,7 +63,7 @@ public class KlotskiDemo extends AbstractDemo implements RenderInterface {
         Optional<GlcNode> optional = standardTrajectoryPlanner.getBest();
         if (optional.isPresent()) {
           GlcNode glcNode = optional.orElseThrow();
-          System.out.println("BEST IN GOAL $=" + glcNode.costFromRoot());
+          IO.println("BEST IN GOAL $=" + glcNode.costFromRoot());
           return new KlotskiSolution( //
               klotskiProblem, //
               GlcNodes.getPathFromRootTo(glcNode), //
@@ -82,11 +82,11 @@ public class KlotskiDemo extends AbstractDemo implements RenderInterface {
               Scalars.intValueExact(nextNode.costFromRoot())));
         }
         if (debugPrint.get())
-          System.out.println(String.format("#=%5d q=%3d $=%3s", domainMap.size(), queue.size(), nextNode.costFromRoot()));
+          IO.println(String.format("#=%5d q=%3d $=%3s", domainMap.size(), queue.size(), nextNode.costFromRoot()));
         standardTrajectoryPlanner.expand(nextNode);
         ++expandCount;
       } else { // queue is empty
-        System.out.println("*** Queue is empty -- No Goal was found ***");
+        IO.println("*** Queue is empty -- No Goal was found ***");
         return null;
       }
     }

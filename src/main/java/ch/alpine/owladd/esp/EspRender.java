@@ -33,7 +33,7 @@ class EspRender implements RenderInterface {
       for (int py = 0; py < 5; ++py)
         if (EspFlows.isField(px, py)) {
           int value = Scalars.intValueExact(board.Get(px, py));
-          // System.out.println(px + " " + value);
+          // IO.println(px + " " + value);
           switch (value) {
           case 0 -> graphics.setColor(EMPTY);
           case 1 -> graphics.setColor(LIGHT);
