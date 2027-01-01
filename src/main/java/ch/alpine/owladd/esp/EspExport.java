@@ -32,7 +32,7 @@ enum EspExport {
     // KlotskiPlot klotskiPlot = new KlotskiPlot(klotskiProblem, TRAFFIC_JAM);
     for (StateTime stateTime : list) {
       BufferedImage bufferedImage = new BufferedImage(320, 320, BufferedImage.TYPE_INT_ARGB);
-      GeometricLayer geometricLayer = new GeometricLayer(Tensors.matrix(new Number[][] { //
+      GeometricLayer geometricLayer = GeometricLayer.of(Tensors.matrix(new Number[][] { //
           { 0, RES, 0 }, //
           { RES, 0, 0 }, //
           { 0, 0, 1 } }));

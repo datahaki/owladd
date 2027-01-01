@@ -53,7 +53,7 @@ class KlotskiPlot {
 
   BufferedImage plot(Tensor board) {
     BufferedImage bufferedImage = new BufferedImage(sy * RES + 1, sx * RES + 1, BufferedImage.TYPE_INT_ARGB);
-    GeometricLayer geometricLayer = new GeometricLayer(Tensors.matrix(new Number[][] { //
+    GeometricLayer geometricLayer = GeometricLayer.of(Tensors.matrix(new Number[][] { //
         { 0, RES, 0 }, //
         { RES, 0, 0 }, //
         { 0, 0, 1 } }));
